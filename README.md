@@ -4,16 +4,16 @@
 
 # `dirs-sys`
 
-System-level helper functions for the [`dirs`](https://github.com/dirs-dev/dirs-rs)
-and [`directories`](https://github.com/dirs-dev/directories-rs) crates.
+System-level helper functions for the [`dirs`](https://codeberg.org/dirs/dirs-rs)
+and [`directories`](https://codeberg.org/dirs/directories-rs) crates.
 
-_Do not use this library directly, use [`dirs`](https://github.com/dirs-dev/dirs-rs)
-or [`directories`](https://github.com/dirs-dev/directories-rs)._
+_Do not use this library directly, use [`dirs`](https://codeberg.org/dirs/dirs-rs)
+or [`directories`](https://codeberg.org/dirs/directories-rs)._
 
 ## Compatibility
 
-This crate only exists to facilitate code sharing between [`dirs`](https://github.com/dirs-dev/dirs-rs)
-and [`directories`](https://github.com/dirs-dev/directories-rs).
+This crate only exists to facilitate code sharing between [`dirs`](https://codeberg.org/dirs/dirs-rs)
+and [`directories`](https://codeberg.org/dirs/directories-rs).
 
 There are no compatibility guarantees whatsoever.
 Functions may change or disappear without warning or any kind of deprecation period.  
