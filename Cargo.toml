@@ -6,6 +6,7 @@ description = "System-level helper functions for the dirs and directories crates
 readme      = "README.md"
 license     = "MIT OR Apache-2.0"
 repository  = "https://codeberg.org/dirs/dirs-sys-rs"
+edition     = "2024"
 
 [dependencies]
 option-ext = "0.2.0"
